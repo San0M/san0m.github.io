@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Itz_Tensh1</title>
+    <link rel="stylesheet" href="css/index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <canvas id="particleCanvas"></canvas>
+
+    <div class="bento-grid">
+
+        <div class="card profile-card">
+            <a href="devices.html" class="btn-devices" title="My devices" data-i18n-title="devicesTitle">
+                <i class="fa-solid fa-mobile-screen-button"></i>
+            </a>
+            
+            <a href="404.html">
+                <img src="img/pfp.png" 
+                     onerror="this.onerror=null; this.src='img/pfp.jpg';" 
+                     alt="Аватар" 
+                     class="avatar">
+            </a>
+
+            <div class="info">
+                <h1>Itz_Tensh1 ♡<span class="prefix">Angel</span></h1>
+                <p data-i18n="bio">I am 19 years old (or 0x13); I graduated from L.A.K., am currently studying at DBTU, and am not working at the moment.</p>
+            </div>
+        </div>
+        
+        <div class="card socials-card">
+            <h2 data-i18n="socialsTitle">Social link's</h2>
+            <div class="social-links">
+                <a href="https://t.me/Im_Tensh1" target="_blank" class="btn-social btn-tg" title="Telegram">
+                    <i class="fa-brands fa-telegram"></i>
+                </a>
+                <a href="https://github.com/san0m" target="_blank" class="btn-social btn-gh" title="GitHub">
+                    <i class="fa-brands fa-github"></i>
+                </a>
+                <a href="https://line.me/ti/p/h99MXd6FC4" target="_blank" class="btn-social btn-line" title="Line">
+                    <i class="fa-brands fa-line"></i>
+                </a>
+                <button id="openWechat" class="btn-social btn-wechat" title="WeChat">
+                    <i class="fa-brands fa-weixin"></i>
+                </button>
+                <a href="mailto:yaitztensh1@gmail.com" class="btn-social btn-gmail" title="Gmail">
+                    <i class="fa-solid fa-envelope"></i>
+                </a>
+                <a href="https://steamcommunity.com/id/TenDRG/" target="_blank" class="btn-social btn-steam" title="Steam">
+                    <i class="fa-brands fa-steam"></i>
+                </a>
+            </div>
+        </div>
+
+        <div class="card skills-card">
+            <h2 data-i18n="skillsTitle">Skill's</h2>
+            <div class="skills-list">
+                <span class="skill-tag">Python</span>
+                <span class="skill-tag">JavaScript</span>
+                <span class="skill-tag">HTML</span>
+                <span class="skill-tag">CSS</span>
+                <span class="skill-tag">Lua</span>
+            </div>
+        </div>
+
+        <div class="bottom-actions">
+            <button id="langToggle" class="btn-lang-floating" type="button" title="Switch language" data-i18n-title="langTitle">
+                RU
+            </button>
+            <button id="openDonate" class="btn-donate-floating" type="button" title="Support Me" data-i18n-title="donateTitle">
+                <i class="fa-solid fa-hryvnia-sign"></i>
+            </button>
+        </div>
+    </div>
+
+    <div id="donateModal" class="modal">
+        <div class="card modal-content">
+            <span class="close-btn"><i class="fa-solid fa-xmark"></i></span>
+            <h2 data-i18n="donateModalTitle">Donate / Support</h2>
+            
+            <div class="donate-list">
+                <div class="donate-item">
+                    <div class="donate-info">
+                        <span data-i18n="cardLabel">Credit Card (Monobank)</span>
+                        <code id="cardNum">4874 0700 6146 8649</code>
+                    </div>
+                    <button class="btn-copy" onclick="copyToClipboard('cardNum', this)" title="Copy" data-i18n-title="copyTitle">
+                        <i class="fa-regular fa-copy"></i>
+                    </button>
+                </div>
+                
+                <div class="donate-item">
+                    <div class="donate-info">
+                        <span>USDT (TON)</span>
+                        <code id="usdtAddr">UQD5AKpz9RptnGAGnpyItHWOLAmqZ7Mw3PqTRQf5KxpN7qEk</code>
+                    </div>
+                    <button class="btn-copy" onclick="copyToClipboard('usdtAddr', this)" title="Copy" data-i18n-title="copyTitle">
+                        <i class="fa-regular fa-copy"></i>
+                    </button>
+                </div>
+
+                <div class="donate-item">
+                    <div class="donate-info">
+                        <span>Gram (TON)</span>
+                        <code id="btcAddr">UQD5AKpz9RptnGAGnpyItHWOLAmqZ7Mw3PqTRQf5KxpN7qEk</code>
+                    </div>
+                    <button class="btn-copy" onclick="copyToClipboard('btcAddr', this)" title="Copy" data-i18n-title="copyTitle">
+                        <i class="fa-regular fa-copy"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="wechatModal" class="modal">
+        <div class="card modal-content" style="text-align: center;">
+            <span class="close-btn"><i class="fa-solid fa-xmark"></i></span>
+            <h2>WeChat</h2>
+            <img src="img/weixin.png" alt="WeChat QR Code" class="wechat-qr">
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
